@@ -1,0 +1,23 @@
+# Never push big backups / build junk to git
+*.tar.gz
+*.tgz
+*.zip
+FUNDA-AI-300PCT-*.tar.gz
+base.apk
+base2.apk
+aligned.apk
+aligned2.apk
+signed.apk
+signed2.apk
+signed.apk.idsig
+signed2.apk.idsig
+funda.keystore
+*.keystore
+*.idsig
+AndroidManifest.xml
+classes.dex
+classes/
+compiled/
+java/
+res/
+appicon.png
